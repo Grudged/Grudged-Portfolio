@@ -70,6 +70,18 @@ export class ProjectsComponent {
       confidentialType: 'personal'
     },
     {
+      title: 'GitNarrative',
+      description: 'Reads a repository\'s commit history and writes it up as a story you can actually read: a technical narrative, a team retrospective, an architecture journey. The model is handed a sampled commit log (hashes, dates, authors, files touched) and told to cite it and to say so when the record doesn\'t show something, so the stories link back to real commits instead of inventing a plot. The landing page carries four written from React, Angular, Node and slugify.',
+      technologies: ['Angular', 'FastAPI', 'PostgreSQL', 'Redis', 'Claude API', 'Stripe', 'Railway'],
+      image: 'screenshots/gitnarrative.png',
+      liveUrl: 'https://gitnarrative.io',
+      githubUrl: '#',
+      category: 'AI/ML',
+      links: ['Live Demo'],
+      diagrams: [],
+      confidentialType: 'personal'
+    },
+    {
       title: 'FirstEmbark',
       description: 'Free, no-login career platform for new graduates. Take a quick interest assessment or enter your degree, get matched to real careers using federal O*NET data, then find training programs, free career centers, and apprenticeships near you — built to give first-time job seekers a fair starting point.',
       technologies: ['FastAPI', 'Vanilla JS', 'O*NET API', 'CareerOneStop API', 'SQLite', 'Hetzner / Coolify'],
